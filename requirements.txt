@@ -1,0 +1,7 @@
+# Core dependencies
+pexpect>=4.8.0
+colorama>=0.4.6
+
+# Optional dependencies for advanced features
+scapy>=2.4.5  # For DDoS attack functionality
+

@@ -1,0 +1,34 @@
+# Configuration files (may contain passwords)
+botnet.json
+*.json
+!requirements.txt
+
+# Log files
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Exported configs
+botnet_export.json
+*_export.json
+
